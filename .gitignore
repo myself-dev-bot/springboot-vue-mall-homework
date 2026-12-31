@@ -1,0 +1,10 @@
+# 依赖与构建产物
+node_modules/
+dist/
+target/
+*.iml
+.idea/
+.vscode/
+
+# 运行时上传目录（保留 SQL 示例用到的样例文件）
+# 后端/file/ 后端/avatar/ 已随示例数据附带
